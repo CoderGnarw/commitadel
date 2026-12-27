@@ -1,0 +1,6 @@
+# Code reviewers: core team. Content reviewers: content team.
+/apps/            @commitadel/core
+/packages/        @commitadel/core
+/content/         @commitadel/content
+/docs/            @commitadel/content
+/tools/           @commitadel/core

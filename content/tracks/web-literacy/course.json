@@ -1,0 +1,43 @@
+{
+  "id": "web-literacy",
+  "title": "Web Literacy",
+  "goalTags": [
+    "web",
+    "game-ui"
+  ],
+  "estHours": 6,
+  "bundled": true,
+  "modules": [
+    {
+      "id": "web-1",
+      "title": "How the web actually works",
+      "estMinutes": 90,
+      "lessons": []
+    },
+    {
+      "id": "web-2",
+      "title": "HTML skeleton",
+      "estMinutes": 90,
+      "lessons": []
+    },
+    {
+      "id": "web-3",
+      "title": "CSS styling basics",
+      "estMinutes": 90,
+      "lessons": []
+    },
+    {
+      "id": "web-4",
+      "title": "Responsive & accessibility basics",
+      "estMinutes": 60,
+      "lessons": []
+    },
+    {
+      "id": "web-5",
+      "title": "Publishing a simple page",
+      "estMinutes": 60,
+      "lessons": []
+    }
+  ],
+  "proExtensions": []
+}

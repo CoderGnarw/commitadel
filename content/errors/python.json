@@ -1,0 +1,41 @@
+[
+  {
+    "signature": "NameError",
+    "languages": ["python"],
+    "title": "NameError — Python does not know this name",
+    "causes": ["You used a word without quotes (words need quotes: \"ten\").", "The variable is defined later in the file.", "Typo: Score vs score."],
+    "firstAid": ["Add quotes around words.", "Define the variable before using it.", "Check capitalization — Python is case-sensitive."],
+    "lesson": "python-2-1"
+  },
+  {
+    "signature": "SyntaxError",
+    "languages": ["python"],
+    "title": "SyntaxError — the sentence is malformed",
+    "causes": ["Missing colon after if/for/def.", "Missing comma or bracket.", "Mixing quotes."],
+    "firstAid": ["Read the line above the error too.", "Check colons and commas."],
+    "lesson": "python-2-1"
+  },
+  {
+    "signature": "IndentationError",
+    "languages": ["python"],
+    "title": "IndentationError — spacing is inconsistent",
+    "causes": ["Mixing tabs and spaces.", "Forgetting to indent a block."],
+    "firstAid": ["Use 4 spaces everywhere; never mix tabs."],
+    "lesson": "python-2-1"
+  },
+  {
+    "signature": "TypeError",
+    "languages": ["python"],
+    "title": "TypeError — wrong kind of value for this operation",
+    "causes": ["Adding text to a number without converting.", "Calling something that is not a function."],
+    "firstAid": ["Convert with int() or str() first."],
+    "lesson": "python-2-1"
+  },
+  {
+    "signature": "off-by-one",
+    "languages": ["python", "javascript", "java", "csharp"],
+    "title": "Off-by-one — the loop runs one step too far or too short",
+    "causes": ["Using <= where < is needed (or the reverse).", "Counting from 1 instead of 0."],
+    "firstAid": ["Print the counter inside the loop and watch the first and last value."]
+  }
+]

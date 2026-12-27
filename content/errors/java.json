@@ -1,0 +1,26 @@
+[
+  {
+    "signature": "cannot find symbol",
+    "languages": ["java"],
+    "title": "Compiler: cannot find symbol",
+    "causes": ["The variable/type is not declared or not imported.", "Typo in the name."],
+    "firstAid": ["Check the declaration and imports.", "Check capitalization."],
+    "lesson": "java-2"
+  },
+  {
+    "signature": "NullPointerException",
+    "languages": ["java"],
+    "title": "NullPointerException — using an object that does not exist yet",
+    "causes": ["The object was never created with new.", "A method returned null."],
+    "firstAid": ["Create the object before using it.", "Add a null check."],
+    "lesson": "java-3"
+  },
+  {
+    "signature": "ArrayIndexOutOfBoundsException",
+    "languages": ["java"],
+    "title": "Index out of bounds",
+    "causes": ["Accessing position length instead of length-1.", "Empty list."],
+    "firstAid": ["Remember: indexes run from 0 to length-1."],
+    "lesson": "java-4"
+  }
+]

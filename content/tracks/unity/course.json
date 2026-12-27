@@ -1,0 +1,80 @@
+{
+  "id": "unity",
+  "title": "Unity (C#)",
+  "goalTags": [
+    "game-3d",
+    "game-2d",
+    "game-logic",
+    "game-ui"
+  ],
+  "estHours": 35,
+  "bundled": false,
+  "modules": [
+    {
+      "id": "unity-1",
+      "title": "Hub, editor & concepts",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "unity-2",
+      "title": "C# for Unity",
+      "estMinutes": 200,
+      "lessons": []
+    },
+    {
+      "id": "unity-3",
+      "title": "Scripts & the lifecycle",
+      "estMinutes": 180,
+      "lessons": []
+    },
+    {
+      "id": "unity-4",
+      "title": "Prefabs & instantiation",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "unity-5",
+      "title": "Physics & collisions",
+      "estMinutes": 180,
+      "lessons": []
+    },
+    {
+      "id": "unity-6",
+      "title": "UI (Canvas)",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "unity-7",
+      "title": "Animation (Animator)",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "unity-8",
+      "title": "Audio",
+      "estMinutes": 120,
+      "lessons": []
+    },
+    {
+      "id": "unity-9",
+      "title": "Scene management & builds",
+      "estMinutes": 120,
+      "lessons": []
+    },
+    {
+      "id": "unity-10",
+      "title": "Capstone: complete small 3D game",
+      "estMinutes": 300,
+      "lessons": []
+    }
+  ],
+  "proExtensions": [
+    "ScriptableObjects & data design",
+    "Save systems",
+    "Performance & profiling"
+  ],
+  "downloadSizeMB": 180
+}

@@ -1,0 +1,79 @@
+{
+  "id": "csharp",
+  "title": "C# Foundations",
+  "goalTags": [
+    "general",
+    "game-logic",
+    "web-backend"
+  ],
+  "estHours": 28,
+  "bundled": false,
+  "modules": [
+    {
+      "id": "csharp-1",
+      "title": ".NET SDK setup",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "csharp-2",
+      "title": "Syntax & types",
+      "estMinutes": 180,
+      "lessons": []
+    },
+    {
+      "id": "csharp-3",
+      "title": "OOP",
+      "estMinutes": 220,
+      "lessons": []
+    },
+    {
+      "id": "csharp-4",
+      "title": "Collections & LINQ",
+      "estMinutes": 200,
+      "lessons": []
+    },
+    {
+      "id": "csharp-5",
+      "title": "Exceptions & resource handling",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "csharp-6",
+      "title": "async/await",
+      "estMinutes": 180,
+      "lessons": []
+    },
+    {
+      "id": "csharp-7",
+      "title": "Files & JSON",
+      "estMinutes": 180,
+      "lessons": []
+    },
+    {
+      "id": "csharp-8",
+      "title": "Testing",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "csharp-9",
+      "title": "Mini projects",
+      "estMinutes": 240,
+      "lessons": []
+    },
+    {
+      "id": "csharp-10",
+      "title": "Capstone: console app + From C# to Unity",
+      "estMinutes": 300,
+      "lessons": []
+    }
+  ],
+  "proExtensions": [
+    ".NET ecosystem tour",
+    "NuGet & libraries",
+    "Advanced LINQ"
+  ],
+  "downloadSizeMB": 44
+}

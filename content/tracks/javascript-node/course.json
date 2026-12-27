@@ -1,0 +1,90 @@
+{
+  "id": "javascript-node",
+  "title": "JavaScript & Node",
+  "goalTags": [
+    "web",
+    "web-backend",
+    "game-ui",
+    "general"
+  ],
+  "estHours": 30,
+  "bundled": true,
+  "modules": [
+    {
+      "id": "js-1",
+      "title": "JS in browser vs Node",
+      "estMinutes": 120,
+      "lessons": [
+        "js-1-1"
+      ]
+    },
+    {
+      "id": "js-2",
+      "title": "Syntax, values, types",
+      "estMinutes": 180,
+      "lessons": [
+        "js-2-1"
+      ]
+    },
+    {
+      "id": "js-3",
+      "title": "Control flow & functions",
+      "estMinutes": 200,
+      "lessons": []
+    },
+    {
+      "id": "js-4",
+      "title": "Arrays & objects",
+      "estMinutes": 200,
+      "lessons": []
+    },
+    {
+      "id": "js-5",
+      "title": "Scope, closures, this (gentle)",
+      "estMinutes": 180,
+      "lessons": []
+    },
+    {
+      "id": "js-6",
+      "title": "The DOM",
+      "estMinutes": 180,
+      "lessons": []
+    },
+    {
+      "id": "js-7",
+      "title": "Asynchronous JS",
+      "estMinutes": 200,
+      "lessons": []
+    },
+    {
+      "id": "js-8",
+      "title": "Node & npm",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "js-9",
+      "title": "Filesystem & CLI tools",
+      "estMinutes": 180,
+      "lessons": []
+    },
+    {
+      "id": "js-10",
+      "title": "Mini projects",
+      "estMinutes": 240,
+      "lessons": []
+    },
+    {
+      "id": "js-11",
+      "title": "Capstone: small REST API + CLI client",
+      "estMinutes": 300,
+      "lessons": []
+    }
+  ],
+  "proExtensions": [
+    "TypeScript intro",
+    "Testing with Vitest/Jest",
+    "Express deep dive",
+    "Error handling patterns"
+  ]
+}

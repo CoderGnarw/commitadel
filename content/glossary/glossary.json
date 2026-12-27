@@ -1,0 +1,14 @@
+[
+  { "term": "variable", "definition": "A named box that holds a value your program can read and change.", "definitionDe": "Eine benannte Box, die einen Wert enthält, den dein Programm lesen und ändern kann." },
+  { "term": "assignment", "definition": "Storing a value in a name, written as name = value.", "definitionDe": "Einen Wert in einem Namen speichern, geschrieben als name = wert." },
+  { "term": "string", "definition": "Text — a sequence of characters, written in quotes.", "definitionDe": "Text — eine Folge von Zeichen, in Anführungszeichen geschrieben." },
+  { "term": "function", "definition": "A named, reusable block of steps that can take inputs and return a result.", "definitionDe": "Ein benannter, wiederverwendbarer Schrittblock, der Eingaben entgegennimmt und ein Ergebnis zurückgibt." },
+  { "term": "loop", "definition": "Code that repeats while a condition is true.", "definitionDe": "Code, der sich wiederholt, solange eine Bedingung wahr ist." },
+  { "term": "object", "definition": "A collection of named values, written with curly braces.", "definitionDe": "Eine Sammlung benannter Werte, in geschweiften Klammern geschrieben." },
+  { "term": "array", "definition": "An ordered list of values, indexed from 0.", "definitionDe": "Eine geordnete Liste von Werten, beginnend bei Index 0." },
+  { "term": "condition", "definition": "A true/false test that decides which code runs.", "definitionDe": "Ein wahr/falsch-Test, der entscheidet, welcher Code läuft." },
+  { "term": "debug", "definition": "Finding and fixing problems in code.", "definitionDe": "Probleme im Code finden und beheben." },
+  { "term": "syntax", "definition": "The grammar rules that decide whether code is well-formed.", "definitionDe": "Die Grammatikregeln, die entscheiden, ob Code wohlgeformt ist." },
+  { "term": "commit", "definition": "A labeled snapshot of your work you can return to later.", "definitionDe": "Ein beschrifteter Schnappschuss deiner Arbeit, zu dem du zurückkehren kannst." },
+  { "term": "repository", "definition": "A project folder tracked by Git, containing code and history.", "definitionDe": "Ein von Git verwalteter Projektordner mit Code und Historie." }
+]

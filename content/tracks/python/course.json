@@ -1,0 +1,21 @@
+{
+  "id": "python",
+  "title": "Python Foundations",
+  "goalTags": ["general", "data", "game-logic", "web-backend"],
+  "estHours": 30,
+  "bundled": true,
+  "modules": [
+    { "id": "python-1", "title": "Setup & first program", "estMinutes": 120, "lessons": ["python-1-1"] },
+    { "id": "python-2", "title": "Variables & data types", "estMinutes": 180, "lessons": ["python-2-1"] },
+    { "id": "python-3", "title": "Control flow", "estMinutes": 200, "lessons": [] },
+    { "id": "python-4", "title": "Functions", "estMinutes": 180, "lessons": [] },
+    { "id": "python-5", "title": "Collections (lists/dicts/sets)", "estMinutes": 200, "lessons": [] },
+    { "id": "python-6", "title": "Strings & files", "estMinutes": 180, "lessons": [] },
+    { "id": "python-7", "title": "Errors & debugging", "estMinutes": 150, "lessons": [] },
+    { "id": "python-8", "title": "OOP basics", "estMinutes": 200, "lessons": [] },
+    { "id": "python-9", "title": "Working with JSON & APIs", "estMinutes": 180, "lessons": [] },
+    { "id": "python-10", "title": "Mini projects", "estMinutes": 240, "lessons": [] },
+    { "id": "python-11", "title": "Capstone: Citadel Keeper", "estMinutes": 300, "lessons": [] }
+  ],
+  "proExtensions": ["Testing with pytest", "Virtual environments & packaging", "Type hints & mypy", "Algorithms intro", "Data analysis taste"]
+}

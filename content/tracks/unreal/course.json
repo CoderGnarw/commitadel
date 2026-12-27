@@ -1,0 +1,73 @@
+{
+  "id": "unreal",
+  "title": "Unreal Engine 5",
+  "goalTags": [
+    "game-3d",
+    "game-logic",
+    "game-ui"
+  ],
+  "estHours": 30,
+  "bundled": false,
+  "modules": [
+    {
+      "id": "unreal-1",
+      "title": "Install & editor tour",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "unreal-2",
+      "title": "Blueprints fundamentals",
+      "estMinutes": 200,
+      "lessons": []
+    },
+    {
+      "id": "unreal-3",
+      "title": "Actors, levels, the pipeline",
+      "estMinutes": 180,
+      "lessons": []
+    },
+    {
+      "id": "unreal-4",
+      "title": "Materials & lighting basics",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "unreal-5",
+      "title": "Input & character movement",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "unreal-6",
+      "title": "UI with UMG",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "unreal-7",
+      "title": "Sound & effects",
+      "estMinutes": 120,
+      "lessons": []
+    },
+    {
+      "id": "unreal-8",
+      "title": "Packaging your game",
+      "estMinutes": 90,
+      "lessons": []
+    },
+    {
+      "id": "unreal-9",
+      "title": "Capstone: complete small Blueprint game",
+      "estMinutes": 300,
+      "lessons": []
+    }
+  ],
+  "proExtensions": [
+    "C++ intro for Blueprint users",
+    "Blueprints best practices",
+    "Performance basics"
+  ],
+  "downloadSizeMB": 90
+}

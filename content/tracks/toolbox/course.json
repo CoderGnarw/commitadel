@@ -1,0 +1,61 @@
+{
+  "id": "toolbox",
+  "title": "Developer Toolbox",
+  "goalTags": [
+    "general",
+    "web",
+    "game-2d",
+    "game-3d",
+    "web-backend",
+    "data",
+    "game-logic",
+    "game-ui"
+  ],
+  "estHours": 8,
+  "bundled": true,
+  "modules": [
+    {
+      "id": "toolbox-1",
+      "title": "Terminal/CLI without fear",
+      "estMinutes": 90,
+      "lessons": []
+    },
+    {
+      "id": "toolbox-2",
+      "title": "Git & GitHub essentials",
+      "estMinutes": 120,
+      "lessons": []
+    },
+    {
+      "id": "toolbox-3",
+      "title": "VS Code productivity",
+      "estMinutes": 90,
+      "lessons": []
+    },
+    {
+      "id": "toolbox-4",
+      "title": "The debugging mindset",
+      "estMinutes": 60,
+      "lessons": []
+    },
+    {
+      "id": "toolbox-5",
+      "title": "Reading error messages (universal)",
+      "estMinutes": 60,
+      "lessons": []
+    },
+    {
+      "id": "toolbox-6",
+      "title": "How to search & read docs",
+      "estMinutes": 60,
+      "lessons": []
+    },
+    {
+      "id": "toolbox-7",
+      "title": "Clean code principles",
+      "estMinutes": 60,
+      "lessons": []
+    }
+  ],
+  "proExtensions": []
+}

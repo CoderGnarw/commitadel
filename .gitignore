@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/out/
+*.log
+.DS_Store
+.venv/
+__pycache__/
+*.sqlite
+*.db
+coverage/
+.vite/
+*.tsbuildinfo
+apps/desktop/dist/
+apps/desktop/release/
+content/.cache/

@@ -1,0 +1,34 @@
+[
+  {
+    "signature": "is not defined",
+    "languages": ["javascript"],
+    "title": "NameError — a name is used before it exists",
+    "causes": ["The variable was never declared, or there is a typo in the name.", "The variable is declared inside a function and used outside it."],
+    "firstAid": ["Check the spelling of the name.", "Declare it with let/const before using it."],
+    "lesson": "python-2-1"
+  },
+  {
+    "signature": "cannot read properties of undefined",
+    "languages": ["javascript"],
+    "title": "TypeError — reading a property of undefined",
+    "causes": ["The object does not exist yet.", "A function returned undefined and you used its result."],
+    "firstAid": ["Check that the object is created before you use it.", "Add a check: if (obj) { ... }"],
+    "lesson": "python-2-1"
+  },
+  {
+    "signature": "is not a function",
+    "languages": ["javascript"],
+    "title": "TypeError — you called something that is not a function",
+    "causes": ["The name holds a value, not a function.", "You wrote parentheses after a variable."],
+    "firstAid": ["Remove the parentheses, or check what the name holds."],
+    "lesson": "python-2-1"
+  },
+  {
+    "signature": "unexpected token",
+    "languages": ["javascript"],
+    "title": "SyntaxError — the parser got confused",
+    "causes": ["A missing bracket, quote, or comma.", "A reserved word used as a name."],
+    "firstAid": ["Look at the line before the reported one.", "Check that every opening bracket has a closing one."],
+    "lesson": "python-2-1"
+  }
+]

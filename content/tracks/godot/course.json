@@ -1,0 +1,93 @@
+{
+  "id": "godot",
+  "title": "Godot 4 (GDScript)",
+  "goalTags": [
+    "game-2d",
+    "game-3d",
+    "game-logic",
+    "game-ui"
+  ],
+  "estHours": 35,
+  "bundled": false,
+  "modules": [
+    {
+      "id": "godot-1",
+      "title": "Editor tour & concepts",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "godot-2",
+      "title": "GDScript basics",
+      "estMinutes": 200,
+      "lessons": []
+    },
+    {
+      "id": "godot-3",
+      "title": "Your first scene: sprites & input",
+      "estMinutes": 200,
+      "lessons": []
+    },
+    {
+      "id": "godot-4",
+      "title": "Physics & collisions",
+      "estMinutes": 180,
+      "lessons": []
+    },
+    {
+      "id": "godot-5",
+      "title": "UI in Godot",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "godot-6",
+      "title": "Signals & communication",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "godot-7",
+      "title": "Tilemaps & level building",
+      "estMinutes": 180,
+      "lessons": []
+    },
+    {
+      "id": "godot-8",
+      "title": "Animation",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "godot-9",
+      "title": "Audio",
+      "estMinutes": 120,
+      "lessons": []
+    },
+    {
+      "id": "godot-10",
+      "title": "Game feel: juice & polish",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "godot-11",
+      "title": "Exporting your game",
+      "estMinutes": 90,
+      "lessons": []
+    },
+    {
+      "id": "godot-12",
+      "title": "Capstone: complete 2D game",
+      "estMinutes": 300,
+      "lessons": []
+    }
+  ],
+  "proExtensions": [
+    "C# in Godot",
+    "3D basics",
+    "Shaders intro",
+    "Publishing to itch.io"
+  ],
+  "downloadSizeMB": 120
+}

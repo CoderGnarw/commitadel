@@ -1,0 +1,33 @@
+{
+  "name": "commitadel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Learn to code. This time for real. — gamified, local-first desktop coding school",
+  "license": "MIT",
+  "workspaces": [
+    "apps/desktop",
+    "packages/*"
+  ],
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "lint:content": "node tools/content-lint.mjs",
+    "validate:content": "node tools/content-lint.mjs",
+    "dev": "npm run dev --workspace=@commitadel/desktop",
+    "dev:web": "npm run dev:web --workspace=@commitadel/desktop",
+    "start": "npm start --workspace=@commitadel/desktop",
+    "build": "npm run build --workspace=@commitadel/desktop",
+    "dist": "npm run dist --workspace=@commitadel/desktop",
+    "icons": "node tools/make-icons.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "jsdom": "^31.3.0",
+    "sharp": "^0.33.5"
+  }
+}

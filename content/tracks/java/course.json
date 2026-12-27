@@ -1,0 +1,79 @@
+{
+  "id": "java",
+  "title": "Java Foundations",
+  "goalTags": [
+    "general",
+    "web-backend",
+    "data"
+  ],
+  "estHours": 28,
+  "bundled": false,
+  "modules": [
+    {
+      "id": "java-1",
+      "title": "JDK + IDE guided setup",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "java-2",
+      "title": "Syntax & types",
+      "estMinutes": 180,
+      "lessons": []
+    },
+    {
+      "id": "java-3",
+      "title": "OOP from day one",
+      "estMinutes": 220,
+      "lessons": []
+    },
+    {
+      "id": "java-4",
+      "title": "Collections & generics",
+      "estMinutes": 200,
+      "lessons": []
+    },
+    {
+      "id": "java-5",
+      "title": "Exceptions",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "java-6",
+      "title": "Lambdas & streams",
+      "estMinutes": 180,
+      "lessons": []
+    },
+    {
+      "id": "java-7",
+      "title": "Files & I/O",
+      "estMinutes": 180,
+      "lessons": []
+    },
+    {
+      "id": "java-8",
+      "title": "Testing with JUnit",
+      "estMinutes": 150,
+      "lessons": []
+    },
+    {
+      "id": "java-9",
+      "title": "Mini projects",
+      "estMinutes": 240,
+      "lessons": []
+    },
+    {
+      "id": "java-10",
+      "title": "Capstone: console application (library manager)",
+      "estMinutes": 300,
+      "lessons": []
+    }
+  ],
+  "proExtensions": [
+    "Maven/Gradle",
+    "Spring Boot intro",
+    "Concurrency basics"
+  ],
+  "downloadSizeMB": 42
+}
